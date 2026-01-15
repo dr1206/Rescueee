@@ -17,6 +17,10 @@ function Login() {
     government: {
       email: 'gov@emergency.gov', 
       password: 'gov123'
+    },
+    volunteer: {
+      email: 'volunteer',
+      password: '123'
     }
   };
 
@@ -26,6 +30,7 @@ function Login() {
     // Check citizen credentials
     if (email === credentials.citizen.email && password === credentials.citizen.password) {
       localStorage.setItem('userRole', 'Citizen');
+      localStorage.setItem('userEmail', email);
       navigate('/citizen-dashboard');
       return;
     }
@@ -33,7 +38,16 @@ function Login() {
     // Check government credentials
     if (email === credentials.government.email && password === credentials.government.password) {
       localStorage.setItem('userRole', 'Government');
+      localStorage.setItem('userEmail', email);
       navigate('/government-dashboard');
+      return;
+    }
+    
+    // Check volunteer credentials
+    if (email === credentials.volunteer.email && password === credentials.volunteer.password) {
+      localStorage.setItem('userRole', 'Volunteer');
+      localStorage.setItem('userEmail', email);
+      navigate('/volunteer-dashboard');
       return;
     }
     
@@ -80,7 +94,19 @@ function Login() {
           Login
         </button>
 
-        
+        <div className="demo-credentials">
+          <h3>Demo Credentials:</h3>
+          <div className="credential-item">
+            <strong>Citizen:</strong> citizen@emergency.gov / citizen123
+          </div>
+          <div className="credential-item">
+            <strong>Government:</strong> gov@emergency.gov / gov123
+          </div>
+          <div className="credential-item">
+            <strong>Volunteer:</strong> volunteer / 123
+          </div>
+        </div>
+
       </div>
     </div>
   );

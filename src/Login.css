@@ -92,6 +92,37 @@
   box-shadow: none;
 }
 
+.demo-credentials {
+  background-color: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 8px;
+  padding: 1rem;
+  text-align: left;
+  margin-top: 1rem;
+}
+
+.demo-credentials h3 {
+  color: #333;
+  font-size: 1rem;
+  margin-bottom: 0.8rem;
+  text-align: center;
+}
+
+.credential-item {
+  color: #666;
+  font-size: 0.85rem;
+  margin-bottom: 0.5rem;
+  line-height: 1.4;
+  padding: 0.5rem;
+  background: white;
+  border-radius: 4px;
+  border-left: 3px solid #667eea;
+}
+
+.credential-item strong {
+  color: #333;
+}
+
 .credentials-info {
   background-color: #f8f9fa;
   border: 1px solid #e9ecef;
