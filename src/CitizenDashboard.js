@@ -151,31 +151,6 @@ function CitizenDashboard() {
           {/* Report Incident Section */}
           <div className="dashboard-section">
             <h3>🚨 Report Incident</h3>
-            {userLocation ? (
-              <div style={{ 
-                background: '#d4edda', 
-                border: '1px solid #c3e6cb', 
-                borderRadius: '5px', 
-                padding: '0.75rem', 
-                marginBottom: '1rem',
-                color: '#155724',
-                fontSize: '0.9rem'
-              }}>
-                ✅ Location available: {userLocation.lat.toFixed(4)}°N, {userLocation.lng.toFixed(4)}°E
-              </div>
-            ) : (
-              <div style={{ 
-                background: '#fff3cd', 
-                border: '1px solid #ffeaa7', 
-                borderRadius: '5px', 
-                padding: '0.75rem', 
-                marginBottom: '1rem',
-                color: '#856404',
-                fontSize: '0.9rem'
-              }}>
-                ⚠️ Waiting for location... Please allow location access when prompted, or click "Get My Location" on the map below.
-              </div>
-            )}
             <div className="incident-form">
               <div className="form-group">
                 <label>Incident Type:</label>
